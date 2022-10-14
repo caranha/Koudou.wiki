@@ -14,6 +14,18 @@ When Koudou is executed, the flow of the program is as follows (words inside quo
             * This file determines a number of untagged places to be of a determined type in each coordinate of the map
         * Generated the businesses and residences. These are supertypes of places that have additional characteristics to be used by the agent
     * Since the process of creating the map takes some time, it automatically saves it in the cache file to be used next time
-2. Generate the agents
-
-3. C
+2. Generate the agents (Inside the Simulation class)
+    * First, loads the GeneratorAttribute, this class is responsible to give the attributes to the agents
+        * These attributes are loaded form the files specified at "SIM_CONFIG.attributes" and "SIM_CONFIG.condition"
+    * Creates the agents by assigning an ID and using the GeneratorAttribute to assign its attributes
+        * These attributes are created based on config files on the config directory
+        * A more descriptive explanation of this proccess of assigning attributes can be found on []
+    * Using the GeneratorAttribute, the agents are assigned households
+        * This means that they are given an house_id (chosen randomly from the available houses) and who they live with is decided.
+        * Additionally, households also have attributes like food in storage
+3. Behaviors are loaded.
+    * This means that activities are separated into behaviors and can be acessed by the agents following this specific behavior
+    * Behaviors are loaded from the files specified on "SIM_CONFIG.behaviors"
+4. Simulation attributes are loaded
+    * These attributes are loaded form the files specified at "SIM_CONFIG.attributes" and "SIM_CONFIG.condition" and have the target named simulation in the csv
+5. Now the simulation can be executed
