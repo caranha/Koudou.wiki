@@ -28,4 +28,7 @@ When Koudou is executed, the flow of the program is as follows (words inside quo
     * Behaviors are loaded from the files specified on "SIM_CONFIG.behaviors"
 4. Simulation attributes are loaded
     * These attributes are loaded form the files specified at "SIM_CONFIG.attributes" and "SIM_CONFIG.condition" and have the target named simulation in the csv
-5. Now the simulation can be executed
+5. Load additional plugins
+    * At the moment we load the evacuation and infection modules.
+    * More details of each module can be found on their respective pages. 
+6. Now the simulation can be executed
