@@ -1,7 +1,7 @@
 The behaviors and attributes of the agents and of the simulation are described by the file in `config/behavioral`. This page will describe what each file in this directory does and some attributes in it as an example.
 
 # condition.csv
-This file is responsible for declaring conditional states that the simulation or the agent may have. For example, this file may declare when an agent is considered "at work" or when the simulation has the attribute "is evac"
+This file is responsible for declaring **conditional states** that the simulation or the agent may have. For example, this file may declare when an agent is considered "at work" or when the simulation has the attribute "is evac"
 
 ## Parameters
 ### target
@@ -22,18 +22,20 @@ If the attribute parameter is `random`, these fields will determine the interval
 The type of the elements to be compared. 
 
 # profession.csv
-Temp
+Describes the possible **professions**, their workplaces and work hours, and the distribution of the agents that will have each profession.
+
 # attributes/attribute_basic.csv
-temp
+Describes **numerical attributes** that the simulation or every agent will have.
+
 # attributes/attribute_option.csv
-temp
-# attributes/attribute_schedule_day_10.csv
-temp
-# attributes/attribute_schedule_day_13.csv
-temp
-# attributes/attribute_schedule.csv
-temp
+Describes **categorical attributes** of the simulation or the agents. This means that each attribute will have one of the possible values described in this file
+
 # attributes/attribute_updateable.csv
-temp
+This file describes **attributes that update each step** of the simulation by a set amount. For example, the energy of each agent will decrease for each passing moment of its futile life until it sleeps and restores its energy.
+
+
+# attributes/attribute_schedule.csv
+Describes **attributes that will only start existing after certain time**. This is useful if you want to trigger an infection or evacuation only after some time has passed.
+
 # behavior/behavior_normal.csv
-temp
+Please refer to the [Action and Behaviors](https://github.com/caranha/Koudou/wiki/Action-and-Behaviors) page.
