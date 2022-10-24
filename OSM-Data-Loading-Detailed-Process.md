@@ -1,10 +1,8 @@
 # Overview
 
-[[/images/Data_loading.jpg |Data loading process]]
-
 The OSM data loading process can be divided into two process:
-1. converting the data to Osmium Map (Load Process)
-2. converting the data to Koudou Map (Data Cleansing, Processing, and Reconstruction)
+1. Reading the Osmium Map and converting it to nodes, ways and bounds(Load Process)
+2. Converting the data to Koudou Map (Data Cleansing, Processing, and Reconstruction)
 
 ## Load Process (OSMHander)
 
