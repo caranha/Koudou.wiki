@@ -1,0 +1,1 @@
+Detailed documentation for future and current developers of Koudou
