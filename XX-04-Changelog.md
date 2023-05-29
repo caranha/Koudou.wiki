@@ -1,6 +1,5 @@
-Version XXX
+Version XXX, what change, the future version should include small iteration version.
 
-What change
 # AMMAS Version -- Version 1.0
 
 
