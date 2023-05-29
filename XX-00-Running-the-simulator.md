@@ -59,6 +59,7 @@ python main.py -p parameters/default.py -s 1111
 Please refer to the log file.
 
 # How to change parameters
+Change the CSV file from the directory of `config`. The change requires a careful consideration. 
 
 # How to analyze the result
 
