@@ -28,7 +28,7 @@ python main.py -p parameters/default.py -s 1111
 
 # Outputs of the simulator and what they mean
 ### List of output files (by alphabetical order)
-`activity_history.csv`: record all the activities of all the agents, it includes time stamps, location, agent basic information, mask, etc.
+`activity_history.csv`: record all the activities of all the agents, it includes time stamps, location, agent basic information, mask, etc. <\n>
 `agent_position_summary.csv`: record the number of agents categorized by the kinds of business, recorded based on time stamp.
 `disease_transition.csv`: record the disease transition, includes information of SEIR model, mask state, agent basic information, location, and time stamp.
 `evac_log.txt`: record which agent enters which evacuation center or be refused.
