@@ -28,18 +28,30 @@ python main.py -p parameters/default.py -s 1111
 
 # Outputs of the simulator and what they mean
 ### List of output files (by alphabetical order)
-`activity_history.csv`: record all the activities of all the agents, it includes time stamps, location, agent basic information, mask, etc. <\n>
+`activity_history.csv`: record all the activities of all the agents, it includes time stamps, location, agent basic information, mask, etc. 
+
 `agent_position_summary.csv`: record the number of agents categorized by the kinds of business, recorded based on time stamp.
+
 `disease_transition.csv`: record the disease transition, includes information of SEIR model, mask state, agent basic information, location, and time stamp.
+
 `evac_log.txt`: record which agent enters which evacuation center or be refused.
+
 `evac_refused_entry.csv`: all refused cases with time stamp.
+
 `evacuation.csv`: record the dynamic of evacuation centers (evacuated occupied, evacuated capacity) and the total number of evacuated. 
+
 `infection_summary.csv`: record the dynamic information of agents that in a certain stage of SEIR.
+
 `infection_transition.csv`: under development
+
 `log.txt`: log of basic execution information, like loading parameters and attributes.
+
 `mask_summary.csv`: record the dynamic information of agents that in a certain mask situation.
+
 `new_infection.csv`: record information when an agent first get infected, source/current location, agent's basic information, mask, disease type, and time stamp.
+
 `symptom.csv`: every symptoms that appear on every agents will be recorded as a row.
+
 `time.txt`: under development
 
 
