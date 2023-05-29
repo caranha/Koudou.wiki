@@ -41,7 +41,13 @@ In general, agents will change their mask behaviors based on their situation. Al
 
 # Infection 
 ## Infection rate
-
+#### Changed by Mask
+Infection rate will be changed depending to different masks the agent is wearing
+| Mask | Reduced Infection Rate |
+| --- | --- |
+| `No Mask` | 1.0 | 
+| `Surgical Mask` | 0.34 |
+| `N95 Mask` | 0.17 |
 
 # Precautionary Measure
 ## Mask
