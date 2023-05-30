@@ -7,9 +7,16 @@ What are the key files, etc.
 # Evacuation Module
 
 # Precautionary Measure Module
+## Mask Measure
+
+## Logs
 
 # Affective Model Module
+## Broadcast Mechanism
 
+## Emotion Infection
+
+## Logs
 
 # Key Files
 
