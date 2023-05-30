@@ -1,11 +1,17 @@
 # How to run the simulator
 ### Set up environment
+
+**FIXME**: Should be main, not ALIFE 2023 in the wiki
+
 ```
 git clone -b ALIFE_2023 https://github.com/caranha/Koudou.git
 cd Koudou
 pip install -r requirements.txt
 ``` 
-### Deploy Map .osm file
+### Deploy Map .osm file 
+
+**FIXME**: How to load an arbitrary map?
+
 Download the .osm file for the tsukuba area and place it on: osm_files/Tx-To-TU.osm
 - To download the file go to: https://www.openstreetmap.org/export and set the following coordinates:
   - minlat="36.0777000"
@@ -16,6 +22,9 @@ Download the .osm file for the tsukuba area and place it on: osm_files/Tx-To-TU.
         https://www.openstreetmap.org/api/0.6/map?bbox=140.0921%2C36.0777%2C140.1201%2C36.1217
 
 ### Modify the config files
+
+**TODO**: A little more information about what kind of configuration can be done
+
 All the files from config directory are configurable, you can freely change the parameter to a desirable situation.
 
 ### Run the simulation
@@ -56,12 +65,18 @@ python main.py -p parameters/default.py -s 1111
 
 
 # How to observe the run
+
+**FIXME**: Not clear what this means.
+
 Please refer to the log file.
 
 # How to change parameters
+
 Change the CSV file from the directory of `config`. The change requires a careful consideration. 
 
 # How to analyze the result
+
+The repository includes a webtool (dashapp) which can be used to check results from the log in a visual version. The DashApp shows... (heatmap, history, etc)
 
 ## Deployment
 ### Installation
