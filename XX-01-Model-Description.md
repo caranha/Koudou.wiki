@@ -7,7 +7,8 @@
 ## Agent Actions
 ### Mask Behavior
 In general, agents will change their mask behaviors based on their situation. Also, different professionals will have different proportion of wearing masks at the initialization. Here is the table.
-#### When self-infection, the change of changing masks to a better one
+#### Self-infection Condition
+When self-infection, the change of changing masks to a better one
 | Condition | Current | Next | Chance |
 | --- | --- | --- | --- |
 | `Self infection masked` | Surgical mask | N95 | 0 |
@@ -15,7 +16,8 @@ In general, agents will change their mask behaviors based on their situation. Al
 | `Self infection unmasked` | No mask | Surgical mask | 0 |
 | `Self infection unmasked` | No mask | N95 | 0 |
 | `Self infection unmasked` | No change | No change | 1 |
-#### Proportion of agents with mask for each profession at initialization. The sum of the proportion of each profession should be 1
+#### At Initialization
+Proportion of agents with mask for each profession at initialization. The sum of the proportion of each profession should be 1
 | Profession | No mask | Surgical mask | N95 mask |
 | --- | --- | --- | --- |
 | `student` | 0.75 | 0.125 | 0.125 |
