@@ -23,9 +23,10 @@ Download the .osm file for the tsukuba area and place it on: osm_files/Tx-To-TU.
 
 ### Modify the config files
 
-**TODO**: A little more information about what kind of configuration can be done
-
 All the files from config directory are configurable, you can freely change the parameter to a desirable situation.
+
+More details about the configuration file can be seen at the [Model Parameters Page](XX-02-Model-Parameters)
+
 
 ### Run the simulation
 `-s`: seed for random number generator. It can help with the reproducibility of the results. If not specified, the
