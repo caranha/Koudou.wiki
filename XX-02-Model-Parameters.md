@@ -11,14 +11,14 @@ As described in `default.py`, there are four files that have been used.
 4. `behavior_symptomatic.csv`: there are behavior options for agent to choose, when the agent's disease gets symptomatic.
 
 # config/behavioral
-1. `condition.csv`:
-2. `attributes/attribute_basic.csv`:
-3. `attributes/attribute_option.csv`:
+1. `condition.csv`: Defines an agent's conditions. Includes hunger, health status, evacuation status, etc.
+2. `attributes/attribute_basic.csv`: Includes three parameters: walking_speed, eat_out_preference, household_food_stock
+3. `attributes/attribute_option.csv`: Includes optional attributes such as symptom, gender, etc.
 4. `attributes/attribute_schedule.csv`:
-5. `profession.csv`:
-6. `/behavior/behavior_normal/csv`:
+5. `profession.csv`: Defines profession details such as working hours and population date.
+6. `/behavior/behavior_normal/csv`: Defines behaviors such as go_to_work, eat_at_home, switch_to_self_isolate, switch_to_evacuation, etc.
 
-# config/evacuaion
+# config/evacuation
 1. `condition_evac.csv`: 
 2. `attributes/attribute_basic_evac.csv`: 
 3. `attributes/attribute_option_evac.csv`:
@@ -27,10 +27,10 @@ As described in `default.py`, there are four files that have been used.
 6. `behavior/behavior_evacuated.csv`:
 
 # config/map
-1. `tsukuba-tu-building-data.csv`:
-2. `business.csv`:
-3. `evacuation_center.json`:
+1. `tsukuba-tu-building-data.csv`: Map building data written using grid. Defines the number of buildings of a type in a area.
+2. `business.csv`: Defines working hour of a business type.
+3. `evacuation_center.json`: A list of evacuation centers.
 
 # osm file and cache
-1. `osm_files/TX-To-TU.osm`:
-2. `cache/TX-To-TU.pkl`:
+1. `osm_files/TX-To-TU.osm`: The OSM map data.
+2. `cache/TX-To-TU.pkl`: The cache made from previously run simulation.
