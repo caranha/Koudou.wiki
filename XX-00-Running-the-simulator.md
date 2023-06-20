@@ -21,7 +21,7 @@ Download the .osm file for the Tsukuba area and place it on: osm_files/Tx-To-TU.
 
 The simulation can be run on any legitimate .osm file.
 However, if the map does not contain enough buildings, the simulation may not run.
-In this case, an error message will be printed
+In this case, an error message will be printed.
 Also, the simulation only includes evacuation centers in Tsukuba area.
 
 ### Modify the config files
