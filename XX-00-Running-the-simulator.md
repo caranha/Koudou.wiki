@@ -10,9 +10,7 @@ pip install -r requirements.txt
 ``` 
 ### Deploy Map .osm file 
 
-**FIXME**: How to load an arbitrary map?
-
-Download the .osm file for the tsukuba area and place it on: osm_files/Tx-To-TU.osm
+Download the .osm file for the Tsukuba area and place it on: osm_files/Tx-To-TU.osm
 - To download the file go to: https://www.openstreetmap.org/export and set the following coordinates:
   - minlat="36.0777000"
   - minlon="140.0921000" 
@@ -20,6 +18,11 @@ Download the .osm file for the tsukuba area and place it on: osm_files/Tx-To-TU.
   - maxlon="140.1201000"
 - Or download using the API req:
         https://www.openstreetmap.org/api/0.6/map?bbox=140.0921%2C36.0777%2C140.1201%2C36.1217
+
+The simulation can be run on any legitimate .osm file.
+However, if the map does not contain enough buildings, the simulation may not run.
+In this case, an error message will be printed
+Also, the simulation only includes evacuation centers in Tsukuba area.
 
 ### Modify the config files
 
