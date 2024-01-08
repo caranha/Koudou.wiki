@@ -55,6 +55,7 @@ The concern level acts as a dynamic scalar, adjusting transfer rates to reflect 
 **Constant Decay**: the constant decay is used for balancing the concern level.
 
 ### Connecting Concern Level with Emotion Model
+As mentioned above, the transition probabilities will be controlled by concern level. To be more specific, if the concern level increases, the transition probabilities of indifferent->worried, worried->afraid, afraid->numb will increase, the transition probabilities of worried->indifferent and afraid->worried will decrease, vice versa.
 
 ## Part two: emotion model’s influence on mask-wearing behaviors
 
