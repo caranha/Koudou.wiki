@@ -11,13 +11,6 @@ What are the key files, etc.
 
 ## Logs
 
-# Affective Model Module
-## Broadcast Mechanism
-
-## Emotion Infection
-
-## Logs
-
 # Key Files
 
 # Key Methods
