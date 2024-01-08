@@ -37,7 +37,7 @@ This is a comprehensive introduction about the emotion model including details a
 
 ## Part one: emotion model
 
-### IWAN emotion model introduction
+### IWAN Emotion Model Introduction
 
 ### Concern Level for Every Agent
 
@@ -53,7 +53,7 @@ The concern level acts as a dynamic scalar, adjusting transfer rates to reflect 
 
 **Constant Decay**: the constant decay is used for balancing the concern level.
 
-### Connecting concern level with emotion model
+### Connecting Concern Level with Emotion Model
 
 ## Part two: emotion model’s influence on mask-wearing behaviors
 
