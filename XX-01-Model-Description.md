@@ -38,6 +38,7 @@ This is a comprehensive introduction about the emotion model including details a
 ## Part one: emotion model
 
 ### IWAN Emotion Model Introduction
+The emotion model adopts a four-stage emotional progression: indifference, worried, afraid, and numb, which named as the IWAN model. Each agent is assigned an emotion state which affects the behavioral activity of the agent and these four emotion states are also changed according to certain probabilities. Not only that, these transition probabilities also change according to external situations, and we compute a value called the concern level, which is used to change these probabilities. For example, if the agent feels more anxious about contagion and the concern level goes up, then the probability of going from the worried to the afraid state goes up.
 
 ### Concern Level for Every Agent
 
