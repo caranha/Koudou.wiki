@@ -61,14 +61,15 @@ As mentioned above, the transition probabilities will be controlled by concern l
 
 ### Definition
 
-**Mask Forget Rate**: the forget rate reveals the probability of forget wearing masks at the beginning of the day.
+**Mask Forget Rate**: the forget rate indicates the probability of forget wearing masks at the beginning of the day.
 
-**Mask Change Intention**: the intention reveals the probability of changing their mask wearing state when they get infected.
+**Mask Change Intention**: the intention indicates the probability of changing their mask wearing state when they get infected.
 
 ### Introduction
 
 In the previous model (ALIFE 2023 Version), the mask model is designed as a basic version: the agents will be assigned a fix mask change intention, which is a probability of increasing mask-wearing behavior when get self-infection, and change their mask-wearing behavior based on it.
 
-In this version, we introduce more dynamics to the mask model. First, we connect the behavior of mask wearing and changing with the emotion states. 
+In this version, we introduce more dynamics to the mask model. First, we connect the behavior of mask wearing and changing with the emotion states, so emotions are reflected in the action of wearing the mask. The mask will be taken off due to certain factors, which reflects the true situation more accurately.
 
 ## Part three: emotion model’s influence on evacuation events
+The current design of this part is simple, the evacuation events are only introduced to influence concern level, please refer to **Crowding Factor** in the part one.
