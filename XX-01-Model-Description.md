@@ -71,5 +71,16 @@ In the previous model (ALIFE 2023 Version), the mask model is designed as a basi
 
 In this version, we introduce more dynamics to the mask model. First, we connect the behavior of mask wearing and changing with the emotion states, so emotions are reflected in the action of wearing the mask. The mask will be taken off due to certain factors, which reflects the true situation more accurately.
 
+### Reasoning
+In reality, agents can't wear masks all the time or wear the same masks all the time. Therefore, we need to design a mask-wearing behavioral intention to change agents' behavior of wearing masks. First, for mask forget rate, if an agent wears a mask on day t-1, it will choose whether to take off the mask or keep it in its original state on day t according to the set probability. For the choice of mask forget rate value, it will be determined by the emotional state of the agents, which have been listed in `emotion.json` file.
+
+For the Mask change intention rate setting, the agent will only tend to change the behavior of wearing the mask if the agent itself is infected. For example, for agents in the WORRIED state, if they are infected or their infection deepens and they are not wearing an N95 mask, then there is a 30% chance that their mask behavior will be upgraded. Conversely, we can also set the intention rate of taking off the mask when agents are recovered, but in this case, the rate should be lower than upgrading the mask.
+
+The above is the current logic, and more customized mask change intention can be set, such as
+1. when the agent's family has elderly people
+2. when entering densely populated or high-risk places: hospitals, shopping malls, evacuation centers, etc.
+
+In fact, some of the factors here have already been indirectly taken into account by the calculation of the concern level, so further thinking is needed when expanding this part.
+
 ## Part three: emotion model’s influence on evacuation events
 The current design of this part is simple, the evacuation events are only introduced to influence concern level, please refer to **Crowding Factor** in the part one.
